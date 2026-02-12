@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sevgililer Günün Kutlu Olsun ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ff4e8a, #ff9ecf);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        color: white;
+    }
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 40px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        background-color: white;
+        color: #ff4e8a;
+        transition: 0.3s;
+    }
+    button:hover {
+        background-color: #ffe3f0;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Sevgililer Günün Kutlu Olsun 💖</h1>
+    <p>
+        Hayatıma girdiğin günden beri her şey daha güzel,  
+        daha anlamlı ve daha heyecanlı.  
+        Sen benim en güzel tesadüfümsün.  
+    </p>
+    <button onclick="mesaj()">Tıkla ❤️</button>
+</div>
+
+<script>
+function mesaj() {
+    alert("Seni çok seviyorum nişanlım ❤️ İyi ki varsın, iyi ki benimlesin!");
+}
+</script>
+
+</body>
+</html>
